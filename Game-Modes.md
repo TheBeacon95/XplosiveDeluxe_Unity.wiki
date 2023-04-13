@@ -22,6 +22,6 @@ If the players succeed, the level is beaten and the players will go to the next 
 All monsters are beaten while at least one player remains.
 
 ### HUD
-The HUD displays all participating players.
+
 
 ## Combative Mode
